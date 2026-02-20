@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Student Management Dashboard</title>
+	<link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+	<header>
+		<h1>Student Management Dashboard</h1>
+	</header>
+	
+	<main>
+		<!-- controls: search + sort -->
+		<section class="controls">
+			<input
+			id="searchInput"
+			type="text"
+			placeholder="Search students by name..."
+			autocomplete="off"
+			/>
+			
+		<select id="sortSelect">
+        <option value="none">Sort by...</option>
+        <option value="name">Name (A–Z)</option>
+        <option value="age">Age (ascending)</option>
+      </select>
+    </section>
+
+    <!-- Message area (no results, validation errors, etc.) -->
+    <p id="message" class="message" aria-live="polite"></p>
+
+    <!-- Student table -->
+    <section class="table-wrap">
+      <table id="studentTable">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Course</th>
+          </tr>
+        </thead>
+        <tbody id="studentTbody">
+          <!-- JS will inject rows here -->
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Add student form -->
+    <section class="form-wrap">
+      <h2>Add New Student</h2>
+
+      <form id="addStudentForm">
+        <label>
+          Name
+          <input id="nameInput" type="text" placeholder="e.g. Caleb" />
+        </label>
+
+        <label>
+          Age
+          <input id="ageInput" type="number" placeholder="e.g. 20" />
+        </label>
+
+        <label>
+          Course
+          <input id="courseInput" type="text" placeholder="e.g. CS" />
+        </label>
+
+        <button type="submit">Add Student</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

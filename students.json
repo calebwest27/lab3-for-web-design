@@ -1,0 +1,9 @@
+[
+  { "id": 1, "name": "Caleb", "age": 20, "course": "CS" },
+  { "id": 2, "name": "Aaron", "age": 20, "course": "Cyber" },
+  { "id": 3, "name": "Joel", "age": 20, "course": "AI" },
+  { "id": 4, "name": "Maya", "age": 19, "course": "Data Science" },
+  { "id": 5, "name": "Ethan", "age": 21, "course": "Software Eng" },
+  { "id": 6, "name": "Liam", "age": 22, "course": "Information Tech" },
+  { "id": 7, "name": "Sofia", "age": 20, "course": "Computer Eng" }
+]
